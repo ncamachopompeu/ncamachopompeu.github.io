@@ -2,10 +2,16 @@
 <html lang="ca">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web de Nicolas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Web De Nicolás</title></title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js" integrity="sha512-EBLzUL8XLl+va/zAsmXwS7Z2B1F9HUHkZwyS/VKwh3S7T/U0nF4BaU29EP/ZSf6zgiIxYAnKLu6bJ8dqpmX5uw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/es/core.min.js" integrity="sha512-GuVoeU19Vs7el8GKo3lq2ogzwCIRBuQDnSL0rtHD4KVq3EymKgG4Uj/SEbbggJ+o+ocAcwdbn8hPSgdVPKdPlQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/css.min.js" integrity="sha512-fQhadp2Av4sRhTYd9TEggQW4NrosThwDUXIMLin90uepvmCZG0mRTdPVtHujrXD22qMTtdQlrAEdvWocezI8ow==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/javascript.min.js" integrity="sha512-yfJUrNGEC39mHLjZ37CZG69Ij9Vnan7NHxXVuuBxafgfk4F+n7j/NhNWtyhKGTYEgWfgUqzPYMZJZY1HIsPCbQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css" integrity="sha512-rO+olRTkcf304DQBxSWxln8JXCzTHlKnIdnMUwYvQa9/Jd4cQaNkItIUj6Z4nvW1dqK0SKXLbn9h4KwZTNtAyw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
   <style>
     /* 1. Submenús en mode fosc */
     body[data-bs-theme="dark"] .dropdown-menu {
@@ -66,37 +72,67 @@
     <div class="container-fluid">
       <!-- 5. Logo i text -->
       <a class="navbar-brand d-flex align-items-center" href="#">
-        <img src="logo.png" alt="Logo" class="logo rounded-circle me-2">
-        <span class="fw-bold">Web de Nicolas</span>
+        <img src="https://ncamachoompeu.github.io/logo.png" alt="Logo" class="logo rounded-circle me-2">
+        <span class="fw-bold">Web d'alumne</span>
       </a>
-
-      <!-- Botó menú mòbil -->
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <!-- Menú -->
+         <!-- Menú -->
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <!-- Projecte 1 -->
+          <!-- Llenguatges -->
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="proj1Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-diagram-project me-1"></i> Primer Trimestre
+              <i class="fa-solid fa-diagram-project me-1"></i> Llenguatges de programació
             </a>
             <ul class="dropdown-menu" aria-labelledby="proj1Dropdown">
-              <li><a class="dropdown-item" href="https://imartine724.github.io/ia"><i class="fa-solid fa-code me-1"></i> Comparem fonts d'informació</a></li>
-              <li><a class="dropdown-item" href="https://imartine724.github.io/t"><i class="fa-solid fa-database me-1"></i> Analitzem informació</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/html"><i class="fa-solid fa-code me-1"></i> HTML</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/css"><i class="fa-brands fa-css me-1"></i> CSS.</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/javascript"><i class="fa-brands fa-js me-1"></i> Javascript</a></li>
             </ul>
           </li>
-          <!-- Projecte 2 -->
+          <!-- Robot Poeta -->
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-folder-open me-1"></i> Segon trimestre
+              <i class="fa-solid fa-folder-open me-1"></i> Robot poeta
             </a>
             <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-chart-line me-1"></i> Projecte 2.1</a></li>
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-cogs me-1"></i> Projecte 2.2</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/robot1"><i class="fa-solid fa-robot me-1"></i>Robot poeta v1</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/robot2"><i class="fa-solid fa-book me-1"></i> Robot poeta v2</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/robot3"><i class="fa-solid fa-book-open me-1"></i> Robot poeta v3</a></li>
             </ul>
+          </li>
+            <!-- Arduino ESP 32 -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-folder-open me-1"></i> Arduino
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/blinking"><i class="fa-solid fa-robot me-1"></i>Blinking</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/semafor"><i class="fa-solid fa-book me-1"></i> Semàfor</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/temperatura"><i class="fa-solid fa-book-open me-1"></i>Temperatura</a></li>
+            </ul>
+          </li>
+           <!-- Joc Pong -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-folder-open me-1"></i> Pong
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/pong-v1"><i class="fa-solid fa-table-tennis-paddle-ball me-1"></i>Pong v1</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/pong-v2"><i class="fa-solid fa-table-tennis-paddle-ball me-1"></i> Pong v2</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/pong-v3"><i class="fa-solid fa-table-tennis-paddle-ball me-1"></i>Pong v3</a></li>
+               <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/pong-v4"><i class="fa-solid fa-table-tennis-paddle-ball me-1"></i>Pong v4</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/pong-v5"><i class="fa-solid fa-table-tennis-paddle-ball me-1"></i> Pong v5</a></li>
+              <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/pong-v6"><i class="fa-solid fa-table-tennis-paddle-ball me-1"></i>Pong v6</a></li>
+            </ul>
+          </li>
+              <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-folder-open me-1"></i> IA
+            </a>             
+              <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
+            <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/ia/"><i class="fa-solid fa-code me-1"></i> Comparem fonts </a></li>
+                <li><a class="dropdown-item" href="https://ncamachopompeu.github.io/t/"><i class="fa-solid fa-code me-1"></i> T Student </a></li>
+             </ul>
           </li>
         </ul>
         <!-- Botó mode clar/fosc -->
@@ -105,36 +141,42 @@
     </div>
   </nav>
 
+      <!-- Botó menú mòbil -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+   
+
   <!-- Contingut -->
   <main class="container py-5">
-    <h1 class="display-5 fw-bold mb-4">Benvinguts als Projectes</h1>
-     <p class="lead">Soc Nicolas de 4t d'ESO de l' <a href="https://agora.xtec.cat/ies-pompeu-fabra-martorell/">Institut Pompeu Fabra</a> de la matèria de Digitalització</p>
-    <p class="lead">Aquesta és una plantilla web amb menú desplegable, icones Font Awesome, mode clar i fosc, i disseny responsiu per mòbil i ordinador utilitzant Bootstrap 5.3.8. Aquest és el punt de partida per editar tot i fer projectes amb el professor Francesc Pérez.</p>
- <p class="lead">Els temes que farem els tres trimestres són:
- <ul>
-   <li><u>1r Trimestre</u>: L'objectiu és tenir un <b>esperit crític i científic</b> en la recerca d'informació comparant l'informació
-     de <a href="https://scholar.google.com/?hl=ca/">  Google Acadèmic</a> amb un model de llenguatge gegant
-      <i> LLM (Large Language Model)/</i> que no és 
-       intel·ligència artificial general perquè no existeix perquè és inteligencia artificial estreta.
-       Cada estudiant estudiarà una fruita o verdura diferent i compararem en el meu cas la pera ecològica i convencional
-   concretament si té més nutrients beneficiosos com: vitamines, minerals, polifenols, carotenoides... etc.</li></a> 
-       
-   <li><u>2n Trimestre</u>: L'objectiu és saber analitzar dades i treure conclusions 
-     pròpies.Cada estudiant analitzarà la contaminació de una ciutat catalana diferent
-     des de l'1 de gener de 1991 fins al 31 de desembre de 2026, hora a hora i dia a dia.
-     També analitzarem com influencia la meteorologia a la contaminació amb dades cada mitja hora des de els anys 90.
-   Per últim ho relacionarem amb les infeccions respiratòries registrades cada dia des del 1 de gener de 2012
-     dels centres d'atenció primària de la meva ciutat que serà... 
-   
-   </li>
-   <li><u>3r Trimestre</u>: L'objectiu és ser creatiu utiltzant eines molt avançades de aprenentatge automàtic com ml5.js
-     que permetrà que quan jo miro la càmara del meu ordinador detecti els sentiments de la meva cara i canvii la forma o la cara del personatge de còmic que he triat.
-     
-     
-  </main>
+    <h1 class="display-5 fw-bold mb-4">Benvinguts a la web d'Nicolás</h1>
+    <p class="lead">Aquesta es la web de la optativa de digitalització de 4t d'ESO feta al <a href="https://agora.xtec.cat/ies-pompeu-fabra-martorell/">institut Pompeu Fabra Martorell</a></p>
+    <p class="lead">Aquesta és una plantilla web amb menú desplegable, icones Font Awesome, mode clar i fosc, i disseny responsiu per mòbil i ordinador utilitzant Bootstrap 5.3.8. Aquest és el punt de partida per editar tot i fer projectes amb el professor Francesc Pérez.
+    <p class="lead"> Els temes que farem els tres trimestres són:
+      <ul>
+        <li><u>1r Trimestre</u> :l'objectiu és tenir un <b>esperit crític i cientìfic</b> en la recerca d'informació, comparant la informació de <a href="https://scholar.google.com/?hl=ca">Google Academic <a> amb un model de lenguatge gegant <i> LLM (Large Lenguage Model) que no és inteligència artificial general que no existeix, perquè és una inteligencia artificial estreta. Cada estudiant estudiará una fruita diferent i compararem en el meu cas la síndria amb el alimant convencional i alimant ecològic, concretament si té més nutrients beneficiosos com vitamines, minerals, polífenols, cateronoides, etc.</i> </a> </li>
+        <li><u>2on Trimestre</u> :L'objectiu és saber analitzar dades i treure conclusions propies. Cada estudiant analitzara la contaminació d'una ciutat catalana diferent, des de l'1 de gener de 1991 fins al 31 de desembre del 2026, hora a hora día a día. També analitzarem com infuencia meteorogía a la contaminació amb dades cada mitja hora desde els anys 90'. Per ùltim, ho relacionarem amb les infeccions respiratòries registrade cada día des del 1 de gener de 2012 del centre d'ateció primària de la meva ciutat que serà ... </li>
+        <li><u>3er Trimestre</u> :l'objectiu és ser creatiu utilitzant eines molt avançades de aprenentatge autoátic com ml5.js que cuan jo miro la càmara del ordinador, detecti els sentiment de la meva cara i canvii la forma o la cara del personatge de còmic que he triat</li>
+      </ul>
+    <p class="lead">Aquest projecte es per el <a href="https://www.unesco.org/es/days/poetry"> dia mundial de la poesia de la UNESCO<a> que sera el 21 de març de 2026. L'objectiu es fer un robot poeta, necesitem aprendre tres idiomes 
+     <li>
+       <h1>HTML</h1>H1 Llenguatges de Marques de HiperText, utilitza marques com &lt;p&gt; per crear paragrafs, ul&lt;ul&gt; per crear llistes desordenades, ol&lt;ol&gt; per llistes ordenades, Per posar imatges escribim &lt;img scr=" "&gt;. Tambe permet fer taules, posar videos i audios</li>
+      &lt;img scr=" "&gt; </li>
+        <img src="html.jpg">
+        <li>CSS: Full d'estils amb cascada:dona forma al html anterior, permet triar tipus de lletra, el color de la lletra, el color del fons, els marges i tot l'estil de la pàgina. Sempre s'escriu aquesta estructura marca{propietat1:valor1;propietat2:valor2}</li>
+        <img src="css.png">
+        <li>Javascript permet el codi interactiu i tot el comportament de la pàgina</li>
+        <img src="javascript.jpg">
+      </ul>
+    </main>  
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
+<script> let valor = 0;
+function incrementa() {
+  valor++;
+  document.getElementById('compte').innerText = valor;
+}
     // Mode clar/fosc amb canvi d'icona
     const themeToggle = document.getElementById('themeToggle');
     const themeIcon = themeToggle.querySelector('i');
